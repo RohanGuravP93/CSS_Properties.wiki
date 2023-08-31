@@ -193,6 +193,23 @@ transition-property | Property names, all, none, initial, inherit | Specifies wh
 transition-timing-function | ease, linear, ease-in, ease-out, ease-in-out, cubic-bezier(), steps(), initial, inherit | Specifies how intermediate property values are calculated during a transition
 unicode-bidi | normal, embed, bidi-override, isolate, isolate-override, plaintext, initial, inherit | Specifies the level of embedding and directionality of text
 user-select | auto, none, text, contain, all, initial, inherit | Controls whether text can be selected by the user
+<html>
+<body>
+<!--StartFragment-->
+
+vertical-align | baseline, sub, super, text-top, text-bottom, middle, top, bottom, percentage, length value, initial, inherit | Vertically aligns inline elements
+-- | -- | --
+visibility | visible, hidden, collapse, initial, inherit | Specifies the visibility of an element
+white-space | normal, nowrap, pre, pre-line, pre-wrap, initial, inherit | Controls how whitespace is handled in text
+widows | Integer value, initial, inherit | Sets the minimum number of lines for a block to be left at the top of a page when a page break occurs
+width | Pixels, percentage, auto, initial, inherit | Sets the width of an element
+word-break | normal, break-all, keep-all, break-word, initial, inherit | Controls line breaking behavior in text
+word-spacing | Normal, length value, initial, inherit | Sets the spacing between words in text
+word-wrap | normal, break-word, initial, inherit | Controls word wrapping in text
+writing-mode | horizontal-tb, vertical-rl, vertical-lr, initial, inherit | Specifies the direction of writing
+z-index | Integer, auto, initial, inherit | Sets the stacking order of an element
+
+
 
 <!--EndFragment-->
 </body>
